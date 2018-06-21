@@ -7,4 +7,4 @@ ICP6
 #Problem 2
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/ICP6/Python_Lesson6/screenshots/Capture3.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/ICP6/Python_Lesson6/screenshots/Capture3.PNG)
 # Result
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/ICP6/Python_Lesson6/screenshots/Capture4.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/ICP6/Python_Lesson6/screenshots/Capture4.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/ICP6/Python_Lesson6/screenshots/Capture5.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/ICP6/Python_Lesson6/screenshots/Capture5.PNG)
