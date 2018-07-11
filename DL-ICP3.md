@@ -40,3 +40,4 @@
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/10.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/10.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/11.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/11.PNG)
 5. Show the graph for W2Vec in TensorBoard
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/12.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/12.PNG)
