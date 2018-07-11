@@ -1,5 +1,6 @@
 # Word embeddings (word2vec)
 Source Code : https://github.com/shruthipinnamwar/CS5590_Python/tree/master/DL-3
+YOutube Video : https://youtu.be/71wrhsavIfs
 ## 1. Change parameters like 'learning rate' then see the change in Loss and how the nearby words change
 # Implementation:
 ### I changed the learning rate from 0.01 to 0.05
