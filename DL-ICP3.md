@@ -1,4 +1,5 @@
 # Word embeddings (word2vec)
+Source Code : https://github.com/shruthipinnamwar/CS5590_Python/tree/master/DL-3
 ## 1. Change parameters like 'learning rate' then see the change in Loss and how the nearby words change
 # Implementation:
 ### I changed the learning rate from 0.01 to 0.05
@@ -41,3 +42,5 @@
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/11.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/11.PNG)
 5. Show the graph for W2Vec in TensorBoard
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/12.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-3/DL%20ICP3%20Documenation/12.PNG)
+
+References : https://github.com/tensorflow/tensorflow/blob/master/tensorflow/examples/tutorials/word2vec/word2vec_basic.py
