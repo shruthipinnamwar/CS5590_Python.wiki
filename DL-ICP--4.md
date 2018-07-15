@@ -1,1 +1,4 @@
-DL ICP -4
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG)
