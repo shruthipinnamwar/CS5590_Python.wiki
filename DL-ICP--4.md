@@ -21,6 +21,8 @@ Graphs:[https://github.com/shruthipinnamwar/CS5590_Python/tree/master/DL4new/gra
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture13.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture13.PNG)
 
 # Stacked_AE
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0-1.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0-1.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0-2.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0-2.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture14.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture14.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture15.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture15.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture16.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture16.PNG)
