@@ -1,3 +1,5 @@
+
+# Simple_Ae
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture0.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture1.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture1.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture2.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture2.PNG)
@@ -12,6 +14,8 @@
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture11.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture11.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture12.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture12.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture13.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture13.PNG)
+
+# Stacked_AE
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture14.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture14.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture15.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture15.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture16.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture16.PNG)
@@ -19,3 +23,10 @@
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture18.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture18.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture19.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture19.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture20.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture20.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture21.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture21.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture22.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture22.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture23.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture23.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture24.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture24.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture25.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture25.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture26.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture26.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture27.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL4new/documentation/Capture27.PNG)
