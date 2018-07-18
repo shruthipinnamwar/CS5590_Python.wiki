@@ -1,14 +1,20 @@
 DL ICP-5
 CNN-Classifiaction Of Neural Networks
+Observations for Different Optimizers [https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/icp-5Observations.xlsx](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/icp-5Observations.xlsx)
+
+TensorBoard Graphs : [https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/TensorBoardGrapghs.rtf](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/TensorBoardGrapghs.rtf)
 Adams Optimizer
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture1.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture1.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture2.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture2.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG)
+RMSProp
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture4.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture4.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG)
+Adagrad Optimizer
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.PNG)
+Gradient Descent
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture10.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture10.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture11.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture11.PNG)
