@@ -6,15 +6,21 @@ TensorBoard Graphs : [https://github.com/shruthipinnamwar/CS5590_Python/blob/mas
 Adams Optimizer
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture1.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture1.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture2.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture2.PNG)
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG)
+
 RMSProp
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture4.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture4.PNG)
+Adagrad Optimizer
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG)
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG)
-Adagrad Optimizer
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png)
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.png)
 Gradient Descent
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG)
+
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png)
+
+Tensor Board Grapghs
+
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.png)
+
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture10.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture10.png)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture11.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture11.png)
