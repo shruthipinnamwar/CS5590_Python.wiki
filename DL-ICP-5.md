@@ -10,15 +10,16 @@ Adams Optimizer
 RMSProp
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture3.PNG)
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture4.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture4.PNG)
-Adagrad Optimizer
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG)
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG)
 Gradient Descent
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture7.PNG)
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture6.PNG)
+Adagrad Optimizer
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture5.PNG)
 
-![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png)
+
 
 Tensor Board Grapghs
+![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture8.png)
 
 ![https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.png](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/Capture9.png)
 
