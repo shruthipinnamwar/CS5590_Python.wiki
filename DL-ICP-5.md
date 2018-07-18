@@ -2,8 +2,8 @@
 # Requirement: Changing the hyperparameters of Text classification for different Optimizers
 # Implentation : 
 ## I changed the hyperparameters for CNN Text Classification ike
-## a. Optimizersb. Filter sizec. Number of filtersd. Dropout probabilitye. Batch size f. Number of epochs and compared the results. Pltted the grapghs in Tensor Board and Logged the observations in Observations Excel below: 
-
+## a. Optimizersb. Filter sizec. Number of filters d. Dropout probabilitye. Batch size f. Number of epochs and compared the results. Pltted the grapghs in Tensor Board and Logged the observations in Observations Excel below: 
+Youtube Video : [https://youtu.be/OzvCz-koCls](https://youtu.be/OzvCz-koCls)
 # CNN-Classification Of Neural Networks
 Observations for Different Optimizers [https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/icp-5Observations.xlsx](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-5/Documentation/icp-5Observations.xlsx)
 
