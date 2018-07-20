@@ -1,35 +1,37 @@
-CNN Model on MNIST Fashion Data
-Optimizer: GradientDescent
-Filter size:16,36
-Final layer: 128
-Accuracy 11%
+# Image Classification of MNIST Digits dataset using CNN Model.
+
+### CNN Model on MNIST Fashion Data
+### Optimizer: GradientDescent
+### Filter size:16,36
+### Final layer: 128
+### Accuracy 11%
 
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/2.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/1.PNG)
-CNN Model on MNIST Data:
-Optimizer: Adam
-Filter size:32,64
-Final layer:1024
-Accuracy: 89%
+### CNN Model on MNIST Data:
+### Optimizer: Adam
+### Filter size:32,64
+### Final layer:1024
+### Accuracy: 89%
 
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/4.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/3.PNG)
-CNN Model on MNIST Data
-Optimizer: GradientDescent
-filter size: 16,36 
-final layer:128 
-Accuracy: 9%
+### CNN Model on MNIST Data
+### Optimizer: GradientDescent
+### filter size: 16,36 
+### final layer:128 
+### Accuracy: 9%
 
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/5.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/6.PNG)
-CNN Model on MNIST  Data
-Optimizer: Adam
-filter size: 16,36 
-final layer:128 
-Accuracy: 90%
+### CNN Model on MNIST  Data
+### Optimizer: Adam
+### filter size: 16,36 
+### final layer:128 
+### Accuracy: 90%
 
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/7.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/8.PNG)
-Tensor Board
+## Tensor Board
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/9.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/10.PNG)
