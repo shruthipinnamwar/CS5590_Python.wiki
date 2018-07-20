@@ -1,4 +1,6 @@
 # Image Classification of MNIST Digits dataset using CNN Model.
+## Requirement : 
+### 1. Classify images of different pieces of clothes using Zalando Fashion MNIST repository.2. Train the model and test it .3. Apply different parameters and compare the test and training classification accuracy of MNSIT Digits and MNSIT Fashion dataset.
 ## Observations:https://github.com/shruthipinnamwar/CS5590_Python/blob/master/icp-6/Documentation/DL-ICP6.rtf
 ## Youtube Video : https://youtu.be/_job0ZX3oxs
 
