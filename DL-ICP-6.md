@@ -1,4 +1,8 @@
 # Image Classification of MNIST Digits dataset using CNN Model.
+Observations:
+The Gradient Descent Optimizer has less accuaracy for the model compared to Adam's optimizer for the same Hyperparameters of filter size(16,36) and final Layer(128)
+References : https://github.com/zalandoresearch/fashion-mnist
+Source Code : https://github.com/shruthipinnamwar/CS5590_Python/tree/master/icp-6/MNIST_CNN/MNIST_CNN
 
 ### CNN Model on MNIST Fashion Data
 ### Optimizer: GradientDescent
