@@ -16,16 +16,20 @@ DL ICP-7
 
 
 # Comparing Loss and Accuracy By Changing Hyperaparameters like Iterations, Learning Rate ,n_hidden, 'n_input, :
+# Adam's Optimizer
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/2.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/3.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/4.PNG)
+# Adagrad Optimizer
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/5.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/6.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/7.PNG)
+# Gradient Descent
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/8.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/9.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/10.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/11.PNG)
+## RMS Optimizer
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/12.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/13.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590_Python/blob/master/DL-icp7/Documentation/14.PNG)
